@@ -1,0 +1,143 @@
+{
+  "extName": {
+    "message": "LookGo Address Guard"
+  },
+  "extDescription": {
+    "message": "Install and paste as usual: blocks lookalikes of addresses you've used and swaps of what you copied. Manage via the toolbar icon."
+  },
+  "blockTitle": {
+    "message": "Suspected lookalike address - paste blocked"
+  },
+  "reasonKnown": {
+    "message": "This address has the same beginning and end as the known address \"$LABEL$\" but a different middle. One of them is very likely a poisoned lookalike; verify it with a reliable source (the counterparty, a contract).",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      }
+    }
+  },
+  "reasonCopied": {
+    "message": "You copied $COPIED$, but $PASTED$ was pasted. Your clipboard may have been tampered with.",
+    "placeholders": {
+      "copied": {
+        "content": "$1"
+      },
+      "pasted": {
+        "content": "$2"
+      }
+    }
+  },
+  "btnCancel": {
+    "message": "Cancel paste (recommended)"
+  },
+  "btnPasteAnyway": {
+    "message": "Paste anyway"
+  },
+  "chkTrust": {
+    "message": "Trust this address from now on"
+  },
+  "footerNote": {
+    "message": "The extension can only check pastes inside web pages. To defend against system-level clipboard trojans and addresses in screenshots, use LookGo for desktop →"
+  },
+  "noticeMismatch": {
+    "message": "The pasted address differs from the one you just copied in the browser. Please double-check."
+  },
+  "pasteFailed": {
+    "message": "Automatic paste failed. Please paste again (no blocking for the next 10 seconds)."
+  },
+  "rowKnown": {
+    "message": "Known address"
+  },
+  "rowCopied": {
+    "message": "You copied"
+  },
+  "rowPasted": {
+    "message": "Pasted now"
+  },
+  "sourceManual": {
+    "message": "added manually"
+  },
+  "sourceLearned": {
+    "message": "remembered automatically"
+  },
+  "knownMeta": {
+    "message": "Source: $SOURCE$, remembered on $DATE$",
+    "placeholders": {
+      "source": {
+        "content": "$1"
+      },
+      "date": {
+        "content": "$2"
+      }
+    }
+  },
+  "popupEnabled": {
+    "message": "Enable paste protection"
+  },
+  "popupEnabledHint": {
+    "message": "When off, no paste is checked"
+  },
+  "knownTitle": {
+    "message": "Known addresses"
+  },
+  "knownEmpty": {
+    "message": "No known addresses yet."
+  },
+  "labelPlaceholder": {
+    "message": "Label (optional)"
+  },
+  "labelAria": {
+    "message": "Label"
+  },
+  "addAddressPlaceholder": {
+    "message": "Paste a TRON / EVM address to trust"
+  },
+  "addLabelPlaceholder": {
+    "message": "Label (optional)"
+  },
+  "addBtn": {
+    "message": "Add"
+  },
+  "addInvalid": {
+    "message": "Not a valid TRON / EVM address"
+  },
+  "delBtn": {
+    "message": "Delete"
+  },
+  "incidentsTitle": {
+    "message": "Recent incidents"
+  },
+  "incidentsEmpty": {
+    "message": "No incidents yet."
+  },
+  "kindLookalikeKnown": {
+    "message": "Lookalike of a known address"
+  },
+  "kindCopyReplaced": {
+    "message": "Copied text was replaced"
+  },
+  "kindCopyMismatch": {
+    "message": "Differs from what you copied"
+  },
+  "outcomeCancelled": {
+    "message": "Cancelled"
+  },
+  "outcomePasted": {
+    "message": "Pasted anyway"
+  },
+  "incidentPasted": {
+    "message": "Pasted"
+  },
+  "incidentOther": {
+    "message": "Compared to"
+  },
+  "limitsNote": {
+    "message": "Limits: the extension cannot see copies made outside the browser and cannot stop system-level clipboard trojans."
+  },
+  "linkDesktop": {
+    "message": "LookGo for desktop"
+  },
+  "linkGithub": {
+    "message": "GitHub"
+  }
+}

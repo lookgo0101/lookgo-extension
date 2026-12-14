@@ -1,0 +1,143 @@
+{
+  "extName": {
+    "message": "LookGo 地址防替换"
+  },
+  "extDescription": {
+    "message": "装好即用，无需设置：在网页粘贴收款地址时自动检查，若与用过的地址首尾相同、中间不同（疑似投毒），或与刚复制的不一致，会拦下提醒。点工具栏图标可管理常用地址。本地运行，不联网。"
+  },
+  "blockTitle": {
+    "message": "疑似仿冒地址，已拦截粘贴"
+  },
+  "reasonKnown": {
+    "message": "这个地址与已知地址「$LABEL$」首尾相同、中间不同——两者中很可能有一个是投毒仿冒地址，请从可靠来源（对方本人、合同）核对。",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      }
+    }
+  },
+  "reasonCopied": {
+    "message": "你复制的是 $COPIED$，粘贴出来却是 $PASTED$，剪贴板可能被篡改。",
+    "placeholders": {
+      "copied": {
+        "content": "$1"
+      },
+      "pasted": {
+        "content": "$2"
+      }
+    }
+  },
+  "btnCancel": {
+    "message": "取消粘贴（推荐）"
+  },
+  "btnPasteAnyway": {
+    "message": "仍然粘贴"
+  },
+  "chkTrust": {
+    "message": "以后信任这个地址"
+  },
+  "footerNote": {
+    "message": "插件只能检查网页里的粘贴；要防系统级剪贴板木马、截图里的地址，请用 LookGo 电脑版 →"
+  },
+  "noticeMismatch": {
+    "message": "粘贴的地址与你刚才在网页里复制的不同，请核对。"
+  },
+  "pasteFailed": {
+    "message": "未能自动粘贴，请再粘贴一次（10 秒内不会再拦截）。"
+  },
+  "rowKnown": {
+    "message": "已知地址"
+  },
+  "rowCopied": {
+    "message": "你复制的"
+  },
+  "rowPasted": {
+    "message": "这次粘贴的"
+  },
+  "sourceManual": {
+    "message": "手动添加"
+  },
+  "sourceLearned": {
+    "message": "自动记住"
+  },
+  "knownMeta": {
+    "message": "来源：$SOURCE$，记住于 $DATE$",
+    "placeholders": {
+      "source": {
+        "content": "$1"
+      },
+      "date": {
+        "content": "$2"
+      }
+    }
+  },
+  "popupEnabled": {
+    "message": "启用粘贴拦截"
+  },
+  "popupEnabledHint": {
+    "message": "关闭后不再检查任何粘贴"
+  },
+  "knownTitle": {
+    "message": "已知地址"
+  },
+  "knownEmpty": {
+    "message": "还没有已知地址。"
+  },
+  "labelPlaceholder": {
+    "message": "备注（可选）"
+  },
+  "labelAria": {
+    "message": "备注"
+  },
+  "addAddressPlaceholder": {
+    "message": "粘贴要信任的 TRON / EVM 地址"
+  },
+  "addLabelPlaceholder": {
+    "message": "备注（可选）"
+  },
+  "addBtn": {
+    "message": "添加"
+  },
+  "addInvalid": {
+    "message": "不是有效的 TRON / EVM 地址"
+  },
+  "delBtn": {
+    "message": "删除"
+  },
+  "incidentsTitle": {
+    "message": "最近拦截"
+  },
+  "incidentsEmpty": {
+    "message": "暂无拦截记录。"
+  },
+  "kindLookalikeKnown": {
+    "message": "与已知地址相似"
+  },
+  "kindCopyReplaced": {
+    "message": "复制内容被替换"
+  },
+  "kindCopyMismatch": {
+    "message": "与刚复制的不一致"
+  },
+  "outcomeCancelled": {
+    "message": "已取消"
+  },
+  "outcomePasted": {
+    "message": "仍然粘贴"
+  },
+  "incidentPasted": {
+    "message": "粘贴"
+  },
+  "incidentOther": {
+    "message": "对照"
+  },
+  "limitsNote": {
+    "message": "限制：插件看不到浏览器之外的复制，也拦不住系统级剪贴板木马。"
+  },
+  "linkDesktop": {
+    "message": "LookGo 电脑版"
+  },
+  "linkGithub": {
+    "message": "GitHub"
+  }
+}

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <title>LookGo</title>
+    <link rel="stylesheet" href="./popup.css" />
+  </head>
+  <body>
+    <header>
+      <h1 id="title"></h1>
+      <label class="switch">
+        <input type="checkbox" id="enabled" />
+        <span id="enabled-text"></span>
+      </label>
+      <p class="hint" id="enabled-hint"></p>
+    </header>
+
+    <section>
+      <h2 id="known-title"></h2>
+      <form id="add-form" autocomplete="off">
+        <input type="text" id="add-address" spellcheck="false" />
+        <input type="text" id="add-label" maxlength="40" />
+        <button type="submit" id="add-btn"></button>
+      </form>
+      <p class="error" id="add-error" role="alert"></p>
+      <ul id="known-list"></ul>
+      <p class="empty" id="known-empty"></p>
+    </section>
+
+    <section>
+      <h2 id="incidents-title"></h2>
+      <ul id="incident-list"></ul>
+      <p class="empty" id="incident-empty"></p>
+    </section>
+
+    <footer>
+      <p id="limits"></p>
+      <p class="links">
+        <a id="link-desktop" href="https://lookgo.org" target="_blank" rel="noopener noreferrer"></a>
+        <a id="link-github" href="https://github.com/lookgo0101/lookgo-extension" target="_blank" rel="noopener noreferrer"></a>
+      </p>
+    </footer>
+    <script type="module" src="./popup.ts"></script>
+  </body>
+</html>
