@@ -15,6 +15,12 @@ Two checks
 1. Lookalike of a known address: a new pasted address has the same beginning and end as one you already know but a different middle. Blocked with a red dialog.
 2. Copy and paste do not match: you copied A in the page but a lookalike B came out when pasting (clipboard tampered with). Blocked; a merely different address only gets an 8-second yellow notice.
 
+How to use
+1. Works right after install, no sign-up or setup: paste receiving addresses as usual.
+2. Recommended: click the extension's toolbar icon → Known addresses and add the addresses you use (labels optional), so lookalikes are caught from day one. Optional: addresses you paste without any warning are remembered automatically.
+3. When the red dialog appears, keep the default "Cancel paste (recommended)" and confirm the address with the other party; choose "Paste anyway" only once you are sure.
+4. The toolbar popup shows recent blocks and lets you switch the extension off temporarily.
+
 Supports TRON (TRC-20 USDT) and EVM (Ethereum, BSC, ...) addresses, works in iframes, English and Chinese UI.
 
 Privacy and open source
